@@ -21,4 +21,14 @@ export class EmPanel extends LitElement {
 }
 ```
 
+### Use your new component in `index.html`
+1. import the script in the `<head>` tag\
+`<script type="module" src="/src/my-component.ts"></script>`
+1. Use the new `<my-component>` in the `<body>` tag ie:
+```
+<body>
+  <my-component></my-component>
+</body>
+```
+
 ### Upload this starter code to github so your next component can begin from this point
